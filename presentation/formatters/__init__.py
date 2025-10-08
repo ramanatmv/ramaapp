@@ -1,0 +1,1 @@
+"""VitaApp package"""
